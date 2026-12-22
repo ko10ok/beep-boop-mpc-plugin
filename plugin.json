@@ -1,0 +1,29 @@
+{
+  "name": "BeepBoop",
+  "manufacturer": "ko10ok",
+  "version": "0.2.2",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "BBop",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "BeepBoop",
+  "knobs": [
+    { "parameter": 0, "label": "Mix" },
+    { "parameter": 1, "label": "Voices" },
+    { "parameter": 2, "label": "Glide" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "FFT/H" },
+    { "parameter": 4, "label": "Harm" },
+    { "parameter": 5, "label": "Detect" }
+  ],
+  "file32": "VST/beep-boop-arm32.so",
+  "file64": "VST/beep-boop-arm64.so",
+  "description": "ko10ok BeepBoop: procedurally synthesized vowel-like FX. Mix balances two continuous levels: 0% dry only, 50% equal dry and wet, 100% wet only. Voices, Glide; Shift: FFT Speed, Harmonics, Detect. No recorded artist samples; experimental prototype.",
+  "author": "ko10ok",
+  "url": "",
+  "license": "MIT"
+}
